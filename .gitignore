@@ -33,3 +33,4 @@ packages/docs/.vitepress/dist/
 # vite temp files
 **/vite.config.js.timestamp**
 **/vite.config.ts.timestamp**
+/packages/oruga-web/react-app
